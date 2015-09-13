@@ -28,4 +28,4 @@ Add info about the layout and design of the PCB...
 
 ## IR
 
-![](https://raw.githubusercontent.com/wiki/jramshur/SRD_Hardware/images/schematics/IR_Schematic.png)
+![](https://raw.githubusercontent.com/wiki/jramshur/SRD_Hardware/images/Schematics/IR_Schematic.png)
