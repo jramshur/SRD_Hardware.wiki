@@ -5,6 +5,7 @@
 * [Enclosure][enclosure]
 * [Battery][battery]
 * [Programming Adaptor][adaptor]
+* [BOM][bom]
 
 
 [home]: https://github.com/jramshur/SRD_Hardware/wiki/Home
@@ -13,3 +14,4 @@
 [enclosure]: https://github.com/jramshur/SRD_Hardware/wiki/Enclosure
 [battery]: https://github.com/jramshur/SRD_Hardware/wiki/Battery
 [adaptor]: https://github.com/jramshur/SRD_Hardware/wiki/Programming-Adaptor
+[bom]: https://github.com/jramshur/SRD_Hardware/wiki/BOM
