@@ -7,7 +7,7 @@ To order the board
 ![](images/adaptor/adaptor_schematic.png)
 
 ![](images/adaptor/pcbtop.png)
-![](images/adaptor/pcbbottome.png)
+![](images/adaptor/pcbbottom.png)
 
 ## BOM
 
