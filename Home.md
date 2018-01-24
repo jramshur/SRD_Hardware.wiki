@@ -2,7 +2,11 @@
 
 ## Description
 
-The simultaneous stimulation-and-recording device (SRD) is a Bluetooth wireless brain-computer interface system designed for use in awake rats. This repository contains design files for the SRD hardware including Eagle PCB files and 3D design files for the enclosure.
+The simultaneous stimulation-and-recording device (SRD) is a Bluetooth wireless brain-computer interface system designed to train cortical circuits in awake rats. This repository contains design files for the SRD hardware including Eagle PCB files and 3D design files for the enclosure.
+
+Software and firmware for this system can be found here:
+* https://github.com/jramshur/SRD_Firmware
+* https://github.com/jramshur/SRD_GUI
 
 ### Features
 - Cypress Semiconductor PSoC 3 System-on-a-Chip 
